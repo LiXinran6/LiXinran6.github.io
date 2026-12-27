@@ -22,11 +22,11 @@ Previously, my research centered on **Affective Computing**, including **Emotion
 ---
 
 ## 🔥 News
-- **Dec. 2026** Awarded the **National Scholarship**, the highest honor for graduate students in China (Top 1%).
+- **Dec. 2026** Awarded the National Scholarship, the highest honor for graduate students in China (Top 1%).
 - **Aug. 2026** Attended IJCAI in Bremen, Germany — my first time attending an academic conference and my first visit to Europe:)
-- **Jul. 2026** Joined **Fudan University** as a Research Assistant working on LLM-based Social Simulation.
+- **Jul. 2026** Joined Fudan University as a Research Assistant working on LLM-based Social Simulation.
 - **May. 2026** One first-author paper accepted to IJCAI 2026.
-- **Mar. 2026** Joined **bilibili** as an Algorithm Intern in the Game AI Application Technical Group.
+- **Mar. 2026** Joined bilibili as an Algorithm Intern in the Game AI Application Technical Group.
 - **Nov. 2025** One first-author paper accepted to AAAI 2026.
 - **Sep. 2025** Started my dual-degree M.S. program at **Waseda University**, Japan — my first international academic experience.
 - **Jul. 2025** One first-author paper accepted to ECAI 2025.
