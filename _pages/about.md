@@ -22,6 +22,7 @@ Previously, my research centered on **Affective Computing**, including **Emotion
 ---
 
 ## 🔥 News
+- **Dec. 2026** Awarded the **National Scholarship**, one of the highest honors for graduate students in China, awarded to the top 1% of students.
 - **Aug. 2026** Attended IJCAI in Bremen, Germany — my first time attending an academic conference and my first visit to Europe:)
 - **Jul. 2026** Joined **Fudan University** as a Research Assistant working on LLM-based Social Simulation.
 - **May. 2026** One first-author paper accepted to IJCAI 2026.
