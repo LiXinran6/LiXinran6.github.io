@@ -159,6 +159,8 @@ Authors: **Xinran Li**, Xiaowei Zhao, Yubo Zhu, Zhiheng Zhang, Zhiqi Huang, Hong
 ## 🏅 Honors & Awards
 
 - **National Scholarship for Graduate Students**, Ministry of Education of China (2026; Top 1%)
+- **Outstanding Graduate of Dalian**, Dalian Municipal Government (2027)
+- **Outstanding Graduate of Dalian University of Technology**, DUT (2027)
 - **Outstanding Master’s Student Award**, DUT (2025, 2026; Top 10%)  
 - **Kitakyushu Academic Research City Scholarship**, Waseda University (2025)  
 - **Direct Admission to Master’s Program**, DUT (2024)  
